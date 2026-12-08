@@ -1,4 +1,4 @@
-const CACHE='room-helper-v18';
+const CACHE='room-helper-v19';
 
 self.addEventListener('install',event=>{
   self.skipWaiting();
