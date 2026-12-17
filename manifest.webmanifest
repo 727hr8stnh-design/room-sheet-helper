@@ -1,0 +1,9 @@
+{
+  "name": "客室仕込みヘルパー",
+  "short_name": "仕込み",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f14",
+  "theme_color": "#10161e",
+  "icons": []
+}
