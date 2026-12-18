@@ -1,9 +1,9 @@
-const CACHE='room-helper-v35';
+const CACHE='room-helper-v36';
 
 self.addEventListener('install',event=>{
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE).then(cache=>cache.addAll(['./manifest.webmanifest']))
+    caches.open(CACHE).then(cache=>cache.addAll(['./manifest.webmanifest','./map.jpg']))
   );
 });
 
